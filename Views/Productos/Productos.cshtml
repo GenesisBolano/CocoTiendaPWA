@@ -1,0 +1,66 @@
+﻿
+@model List<CocoTienda.Models.Productos>
+
+@{
+}
+
+<div class="container-fluid p-3">
+
+    @if (TempData["Mensaje"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["Compra finalizada con exitos"]
+        </div>
+    }
+
+    <h1 class="mb-4 fw-bold">Productos</h1>
+    <form asp-action="Productos" asp-controller="Productos" method="get">
+            <div class="row g-2 mb-4 justify-content-center">
+                <div class="col-md-3">
+                    <select class="form-select" name="CategoriaId">
+                        <option value="">Todas las categorías</option>
+                        @foreach (var cat in (List<CocoTienda.Models.Categoria>)ViewBag.Categorias)
+                        {
+                            <option value="@cat.Id">@cat.Nombre</option>
+                        }
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <input type="text" class="form-control" name="buscar" placeholder="Buscar producto" />
+                </div>
+                <div class="col-md-1">
+                    <button class="btn btn-primary w-100" type="submit">Buscar</button>
+                </div>
+            </div>
+    </form>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+        @foreach (var prod in Model)
+        {
+            <div class="col">
+                <div class="card h-100">
+                    <img src="~/img_prod/@prod.ImagenProducto" class="card-img-top pt-3" style="height: 150px; object-fit: contain;" alt="@prod.Nombre" />
+                    <div class="card-body">
+                        <h5 class="card-title">@prod.Nombre</h5>
+                        <p class="card-text">Precio: $@prod.Precio</p>
+                        <a asp-controller="Carrito" asp-action="Cart" asp-route-id="@prod.Id" class="btn btn-primary">Comprar</a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+
+    @{
+        var pager = (CocoTienda.Helpers.Pager)ViewBag.Pager;
+    }
+    @if (pager.TotalPages > 1)
+    {
+        <div class="d-flex justify-content-center mt-4">
+            @for (int i = 1; i <= pager.TotalPages; i++)
+            {
+                <a asp-controller="Productos" asp-action="Productos" asp-route-pg="@i" class="btn @(i == pager.CurrentPage ? 
+                    "btn-primary" : "btn-outline-primary") mx-1">@i</a>
+            }
+        </div>
+    }
+
+</div>

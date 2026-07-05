@@ -1,0 +1,32 @@
+﻿@model CocoTienda.Models.Usuario
+
+@{
+    ViewData["Title"] = "Crear Usuario";
+}
+
+<h1 class="text-center mb-4">Crear Nuevo Usuario</h1>
+<div class="row justify-content-center mb-5" style="min-height: 70vh;" >
+    <div class="col-sm-4">
+        <form asp-action="Crear" asp-controller="Usuario" method="post">
+            <div class="mb-2">
+                <label class="form-label" asp-for="NombreUsuario">Usuario</label>
+                <input type="text" class="form-control form-control-sm" asp-for="NombreUsuario" />
+                <span asp-validation-for="NombreUsuario" class="text-danger"></span>
+            </div>
+            <div class="mb-2">
+                <label class="form-label" asp-for="Contrasena">Contraseña</label>
+                <input type="password" class="form-control form-control-sm" asp-for="Contrasena" />
+                <span asp-validation-for="Contrasena" class="text-danger"></span>
+            </div>
+            <div class="mb-2">
+                <button class="btn btn-primary" type="submit">Crear</button>
+                <a class="btn btn-info" asp-action="Administrar" asp-controller="Usuario">Volver</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+

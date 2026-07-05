@@ -1,0 +1,331 @@
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\bin\Debug\net9.0\appsettings.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\bin\Debug\net9.0\CocoTienda.staticwebassets.runtime.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\bin\Debug\net9.0\CocoTienda.staticwebassets.endpoints.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\bin\Debug\net9.0\CocoTienda.exe
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\bin\Debug\net9.0\CocoTienda.deps.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\bin\Debug\net9.0\CocoTienda.runtimeconfig.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\bin\Debug\net9.0\CocoTienda.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\bin\Debug\net9.0\CocoTienda.pdb
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\CocoTienda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\CocoTienda.AssemblyInfoInputs.cache
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\CocoTienda.AssemblyInfo.cs
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\CocoTienda.csproj.CoreCompileInputs.cache
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\CocoTienda.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\CocoTienda.RazorAssemblyInfo.cache
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\CocoTienda.RazorAssemblyInfo.cs
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\scopedcss\bundle\CocoTienda.styles.css
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\scopedcss\projectbundle\CocoTienda.bundle.scp.css
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\fsyv6jwqhf-61n19gt1b8.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\6nqhzsw9x8-xtxxf3hu2r.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\pw2fvwwxsh-bqjiyaj88i.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\dqrwxdklw1-c2jlpeoesf.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\r1a9v1zto2-erw9l3u2r3.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\833o7ib91t-aexeepp0ev.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\yooregp10l-d7shbmvgxk.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\jx5curomjh-ausgxo2sd3.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\q1pu3twjwb-k8d9w2qqmf.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\oj3axefi9q-cosvhxvwiu.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\y1on89nbj9-ub07r2b239.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\5p0mp2qd5n-fvhpjtyr6v.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\k1zgz172rq-b7pk76d08c.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\j9mp1ixzen-fsbi9cje9m.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\t8emyc450e-rzd6atqjts.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\etdo916bsv-ee0r1s7dh0.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\ph67sxlw5c-dxx9fxp4il.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\a1nh688tl9-jd9uben2k1.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\lt6y48vo1f-khv3u5hwcm.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\pl9feoriit-r4e9w2rdcm.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\bzhrjrxv5n-lcd1t2u6c8.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\aj7qzoiljk-c2oey78nd0.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\driy8kvi64-tdbxkamptv.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\lzwd2o3r0n-j5mq2jizvt.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\mavu0bxze0-06098lyss8.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\76s2uluhcm-nvvlpmu67g.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\9il90nbjre-s35ty4nyc5.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\teuzi7um2o-pj5nd1wqec.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\5jnlpyjvq2-46ein0sx1k.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\7eoay1ir4w-v0zj4ognzu.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\z9n2e29qwh-37tfw0ft22.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\tlqf9ln4o1-hrwsygsryq.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\vc4le46idj-pk9g2wxc8p.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\a8k77hi1ot-ft3s53vfgj.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\c8r1jdu1d6-6cfz1n2cew.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\5lpgbboate-6pdc2jztkx.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\ldydb21mxu-493y06b0oq.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\qom8rldm53-iovd86k7lj.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\phhq7i9dhw-vr1egmr9el.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\mgrp1tm0ry-kbrnm935zg.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\rallzhzgb8-jj8uyg4cgr.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\6fg14upyj0-y7v9cxd14o.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\i2q6x1mqqi-notf2xhcfb.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\b5wiellcpi-h1s4sie4z3.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\hzk4o56gid-63fj8s7r0e.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\oydfr96yom-0j3bgjxly4.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\2x0ckzvgxe-47otxtyo56.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\nkvrm2cc0w-4v8eqarkd7.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\opd19q8q2p-356vix0kms.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\46d0bcxk7s-83jwlth58m.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\8dxpqfxygo-mrlpezrjn3.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\9er4jyhcn5-lzl9nlhx6b.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\8ynyjlqghw-ag7o75518u.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\cp3h765jze-x0q3zqp4vz.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\2m49ea5ajf-0i3buxo5is.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\s71woebl2b-o1o13a6vjx.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\mw00nrlum3-ttgo8qnofa.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\n7jsjkvs70-2z0ns9nrw6.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\xc5h4qyhit-muycvpuwrr.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\40iz3fqkr0-87fc7y1x7t.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\wzzmfj8455-mlv21k5csn.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\axivcp3v8h-jq7hsa95g1.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\eefoixrudp-jq7hsa95g1.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\staticwebassets\msbuild.CocoTienda.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\staticwebassets\msbuild.CocoTienda.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\staticwebassets\msbuild.build.CocoTienda.props
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.CocoTienda.props
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.CocoTienda.props
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\CocoTienda.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\refint\CocoTienda.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\CocoTienda.pdb
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\CocoTienda.genruntimeconfig.cache
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\ref\CocoTienda.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\CocoTienda\obj\Debug\net9.0\compressed\xxapkxovx5-y40agxnux8.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\CocoTienda.csproj.AssemblyReference.cache
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\CocoTienda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\CocoTienda.AssemblyInfoInputs.cache
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\CocoTienda.AssemblyInfo.cs
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\CocoTienda.csproj.CoreCompileInputs.cache
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\CocoTienda.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\CocoTienda.RazorAssemblyInfo.cache
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\CocoTienda.RazorAssemblyInfo.cs
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\CocoTienda.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\refint\CocoTienda.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\CocoTienda.pdb
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\CocoTienda.staticwebassets.endpoints.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\appsettings.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\CocoTienda.staticwebassets.runtime.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\CocoTienda.exe
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\CocoTienda.deps.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\CocoTienda.runtimeconfig.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\CocoTienda.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\CocoTienda.pdb
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Humanizer.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\System.Formats.Asn1.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\scopedcss\bundle\CocoTienda.styles.css
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\scopedcss\projectbundle\CocoTienda.bundle.scp.css
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\xxapkxovx5-y40agxnux8.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\fsyv6jwqhf-61n19gt1b8.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\6nqhzsw9x8-xtxxf3hu2r.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\pw2fvwwxsh-bqjiyaj88i.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\dqrwxdklw1-c2jlpeoesf.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\r1a9v1zto2-erw9l3u2r3.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\833o7ib91t-aexeepp0ev.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\yooregp10l-d7shbmvgxk.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\jx5curomjh-ausgxo2sd3.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\q1pu3twjwb-k8d9w2qqmf.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\oj3axefi9q-cosvhxvwiu.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\y1on89nbj9-ub07r2b239.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\5p0mp2qd5n-fvhpjtyr6v.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\k1zgz172rq-b7pk76d08c.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\j9mp1ixzen-fsbi9cje9m.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\t8emyc450e-rzd6atqjts.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\etdo916bsv-ee0r1s7dh0.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\ph67sxlw5c-dxx9fxp4il.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\a1nh688tl9-jd9uben2k1.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\lt6y48vo1f-khv3u5hwcm.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\pl9feoriit-r4e9w2rdcm.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\bzhrjrxv5n-lcd1t2u6c8.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\aj7qzoiljk-c2oey78nd0.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\driy8kvi64-tdbxkamptv.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\lzwd2o3r0n-j5mq2jizvt.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\mavu0bxze0-06098lyss8.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\76s2uluhcm-nvvlpmu67g.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\9il90nbjre-s35ty4nyc5.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\teuzi7um2o-pj5nd1wqec.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\5jnlpyjvq2-46ein0sx1k.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\7eoay1ir4w-v0zj4ognzu.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\z9n2e29qwh-37tfw0ft22.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\tlqf9ln4o1-hrwsygsryq.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\vc4le46idj-pk9g2wxc8p.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\a8k77hi1ot-ft3s53vfgj.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\c8r1jdu1d6-6cfz1n2cew.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\5lpgbboate-6pdc2jztkx.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\ldydb21mxu-493y06b0oq.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\qom8rldm53-iovd86k7lj.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\phhq7i9dhw-vr1egmr9el.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\mgrp1tm0ry-kbrnm935zg.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\rallzhzgb8-jj8uyg4cgr.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\6fg14upyj0-y7v9cxd14o.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\i2q6x1mqqi-notf2xhcfb.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\b5wiellcpi-h1s4sie4z3.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\hzk4o56gid-63fj8s7r0e.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\oydfr96yom-0j3bgjxly4.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\2x0ckzvgxe-47otxtyo56.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\nkvrm2cc0w-4v8eqarkd7.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\opd19q8q2p-356vix0kms.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\46d0bcxk7s-83jwlth58m.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\8dxpqfxygo-mrlpezrjn3.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\9er4jyhcn5-lzl9nlhx6b.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\8ynyjlqghw-ag7o75518u.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\cp3h765jze-x0q3zqp4vz.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\2m49ea5ajf-0i3buxo5is.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\s71woebl2b-o1o13a6vjx.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\mw00nrlum3-ttgo8qnofa.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\n7jsjkvs70-2z0ns9nrw6.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\xc5h4qyhit-muycvpuwrr.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\40iz3fqkr0-87fc7y1x7t.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\wzzmfj8455-mlv21k5csn.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\axivcp3v8h-jq7hsa95g1.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\compressed\eefoixrudp-jq7hsa95g1.gz
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\staticwebassets\msbuild.CocoTienda.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\staticwebassets\msbuild.CocoTienda.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\staticwebassets\msbuild.build.CocoTienda.props
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.CocoTienda.props
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.CocoTienda.props
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\CocoTienda.csproj.Up2Date
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\CocoTienda.genruntimeconfig.cache
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\obj\Debug\net9.0\ref\CocoTienda.dll
+C:\Users\lala\Desktop\UNIVERSIDAD\2026\PWA\2da entrega proyecto\CocoTienda\bin\Debug\net9.0\Newtonsoft.Json.dll

@@ -1,0 +1,40 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model CocoTienda.Models.Productos
+@{
+    ViewData["Title"] = "Eliminar Producto";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<h1 class="text-center mb-4">Eliminar Producto</h1>
+<div class="row justify-content-center mb-5" style="min-height: 70vh;">
+    <div class="col-sm-4">
+        <form asp-action="EliminarConfirmado" asp-controller="Productos" method="post">
+            <input type="hidden" asp-for="Id" />
+            <div class="mb-2">
+                <label class="form-label" asp-for="Nombre">Nombre</label>
+                <input type="text" class="form-control form-control-sm" asp-for="Nombre" readonly />
+            </div>
+            <div class="mb-2">
+                <label class="form-label" asp-for="Descripción">Descripción</label>
+                <input type="text" class="form-control form-control-sm" asp-for="Descripción" readonly />
+            </div>
+            <div class="mb-2">
+                <label class="form-label" asp-for="ImagenProducto">Imagen</label>
+                <img src="~/img_prod/@Model.ImagenProducto" style="width:80px; height:80px; object-fit:contain;" />
+                <input type="hidden" asp-for="ImagenProducto" readonly />
+            </div>
+            <div class="mb-2">
+                <label class="form-label" asp-for="Precio">Precio</label>
+                <input type="text" class="form-control form-control-sm" asp-for="Precio" readonly />
+            </div>
+            <div class="mb-2">
+                <button class="btn btn-danger" type="submit">Eliminar</button>
+                <a class="btn btn-info" asp-action="Administrar" asp-controller="Productos">Volver</a>
+            </div>
+        </form>
+    </div>
+</div>

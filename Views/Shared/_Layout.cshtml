@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - CocoTienda</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/CocoTienda.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+<body class=" bg-light">
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold" asp-area="" asp-controller="CocoTienda" asp-action="Inicio">CocoTienda</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="CocoTienda" asp-action="Inicio">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Productos" asp-action="Productos">Productos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="CocoTienda" asp-action="Servicios">Servicios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Usuario" asp-action="Index">Admin</a>
+                        </li>
+
+                    </ul>
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a asp-controller="Carrito" asp-action="Carrito">
+                                <i class="bi bi-cart"></i>
+                                <span class="badge bg-danger">@(TempData["Contar"] ?? 0)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+        <main role="main" class="flex-grow-1 pb-5">
+            @RenderBody()
+        </main>
+    
+
+    <footer class="mt-auto bg-dark-subtle">
+        <div class="container py-2">
+            <div class="row">
+                <div class="col-md-4 mb-1">
+                    <h5 class="fw-bold">CocoTienda</h5>
+                    <p class="text-black">CUIT: 20191000219</p>
+                    <p><i class="bi bi-geo-alt-fill me-2"></i>Sarandi - Avellaneda, Buenos Aires</p>
+                    <p><i class="bi bi-telephone-fill me-2"></i>+54 11 1234-5678</p>
+                </div>
+
+                <div class="col-md-4 mb-1">
+                    <h5 class="fw-bold">Seguinos</h5>
+                    <div class="d-flex gap-3 mt-2">
+                        <a href="https://www.instagram.com" target="_blank">
+                            <i class="bi bi-instagram" style="font-size: 1.5rem; color: #E1306C;"></i>
+                        </a>
+                        <a href="https://www.whatsapp.com" target="_blank">
+                            <i class="bi bi-whatsapp" style="font-size: 1.5rem; color: #25D366;"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,589 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\CocoTienda.bundle.scp.css",
+      "PackagePath": "staticwebassets\\CocoTienda.jq7hsa95g1.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_anim\\img1.png",
+      "PackagePath": "staticwebassets\\img_anim\\img1.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_anim\\img2.png",
+      "PackagePath": "staticwebassets\\img_anim\\img2.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_anim\\img3.png",
+      "PackagePath": "staticwebassets\\img_anim\\img3.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_anim\\img4.png",
+      "PackagePath": "staticwebassets\\img_anim\\img4.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_anim\\img5.png",
+      "PackagePath": "staticwebassets\\img_anim\\img5.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_anim\\img6.png",
+      "PackagePath": "staticwebassets\\img_anim\\img6.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_carousel\\img1.png",
+      "PackagePath": "staticwebassets\\img_carousel\\img1.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_carousel\\img2.png",
+      "PackagePath": "staticwebassets\\img_carousel\\img2.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_carousel\\img3.png",
+      "PackagePath": "staticwebassets\\img_carousel\\img3.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_carousel\\img4.png",
+      "PackagePath": "staticwebassets\\img_carousel\\img4.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_logo\\LogoTienda.png",
+      "PackagePath": "staticwebassets\\img_logo\\LogoTienda.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\0471f6e4-8df3-454e-a771-2a3593862bd8-correa_retractil.png",
+      "PackagePath": "staticwebassets\\img_prod\\0471f6e4-8df3-454e-a771-2a3593862bd8-correa_retractil.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\09df72ff-4097-4c7e-bde4-87e028e5e748-royal_canin_mini_adult8.png",
+      "PackagePath": "staticwebassets\\img_prod\\09df72ff-4097-4c7e-bde4-87e028e5e748-royal_canin_mini_adult8.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\1494bf36-36b6-47a7-bd6b-5f23812fad5b-Cama Moises.png",
+      "PackagePath": "staticwebassets\\img_prod\\1494bf36-36b6-47a7-bd6b-5f23812fad5b-Cama Moises.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\1d71cc1f-608d-4607-8f87-f3250071aac1-juguete_ardilla.png",
+      "PackagePath": "staticwebassets\\img_prod\\1d71cc1f-608d-4607-8f87-f3250071aac1-juguete_ardilla.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\2c819db2-2614-4911-981d-bb354011b444-cama_dona.png",
+      "PackagePath": "staticwebassets\\img_prod\\2c819db2-2614-4911-981d-bb354011b444-cama_dona.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\322cbc8e-b971-49df-ac0e-67bb2b8be6fc-proplan_gato_salmon_salsa.png",
+      "PackagePath": "staticwebassets\\img_prod\\322cbc8e-b971-49df-ac0e-67bb2b8be6fc-proplan_gato_salmon_salsa.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\32a800fb-76aa-4a79-94b6-d08f0cff1cc7-cama_roja_mascota.png",
+      "PackagePath": "staticwebassets\\img_prod\\32a800fb-76aa-4a79-94b6-d08f0cff1cc7-cama_roja_mascota.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\340988a4-448d-4270-acf9-4aa86cd1edfd-comedero_lento.png",
+      "PackagePath": "staticwebassets\\img_prod\\340988a4-448d-4270-acf9-4aa86cd1edfd-comedero_lento.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\3d8db000-b066-4928-be24-874e81d23a21-soga_mordedor.png",
+      "PackagePath": "staticwebassets\\img_prod\\3d8db000-b066-4928-be24-874e81d23a21-soga_mordedor.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\4787df42-1003-411b-a0fc-ea2d9ad5fd45-purina_excellent_skincare.png",
+      "PackagePath": "staticwebassets\\img_prod\\4787df42-1003-411b-a0fc-ea2d9ad5fd45-purina_excellent_skincare.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\55974779-0d2c-4f20-8f18-0e08c5f345f7-cama_cuadrada_mascota.png",
+      "PackagePath": "staticwebassets\\img_prod\\55974779-0d2c-4f20-8f18-0e08c5f345f7-cama_cuadrada_mascota.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\5635503e-131e-4299-9bc6-4ab5442b78b3-pelotas_goma.png",
+      "PackagePath": "staticwebassets\\img_prod\\5635503e-131e-4299-9bc6-4ab5442b78b3-pelotas_goma.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\5cf1f3a5-5fb6-49f6-9324-cfbcf6fef0d5-tunel_gato.png",
+      "PackagePath": "staticwebassets\\img_prod\\5cf1f3a5-5fb6-49f6-9324-cfbcf6fef0d5-tunel_gato.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\66ca1708-030d-496f-9e9e-0ede5320b9e8-colchon_doble_mascota.png",
+      "PackagePath": "staticwebassets\\img_prod\\66ca1708-030d-496f-9e9e-0ede5320b9e8-colchon_doble_mascota.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\6c9d1933-60c8-433f-9fc1-becb0289b2d1-collar_gato.png",
+      "PackagePath": "staticwebassets\\img_prod\\6c9d1933-60c8-433f-9fc1-becb0289b2d1-collar_gato.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\6f146f2a-c413-4344-a29e-da0fd91d4675-proplan_puppy.png",
+      "PackagePath": "staticwebassets\\img_prod\\6f146f2a-c413-4344-a29e-da0fd91d4675-proplan_puppy.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\6f51618d-69e2-4fa8-bfd5-ba0fab374ae1-proplan_gato_adult7.png",
+      "PackagePath": "staticwebassets\\img_prod\\6f51618d-69e2-4fa8-bfd5-ba0fab374ae1-proplan_gato_adult7.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\7b106e3b-3319-4e9f-b64c-a5cf338d3486-rascador.png",
+      "PackagePath": "staticwebassets\\img_prod\\7b106e3b-3319-4e9f-b64c-a5cf338d3486-rascador.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\9370f3f5-ede0-4993-ae09-4c232425fbb9-juguete_aro.png",
+      "PackagePath": "staticwebassets\\img_prod\\9370f3f5-ede0-4993-ae09-4c232425fbb9-juguete_aro.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\99b7b661-d01a-4649-accf-bd0bc33506b9-proplan.png",
+      "PackagePath": "staticwebassets\\img_prod\\99b7b661-d01a-4649-accf-bd0bc33506b9-proplan.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\Cama Moises.png",
+      "PackagePath": "staticwebassets\\img_prod\\Cama Moises.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\ChatGPT Image 5 jul 2026, 11_29_42 a.m..png",
+      "PackagePath": "staticwebassets\\img_prod\\ChatGPT Image 5 jul 2026, 11_29_42 a.m..png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\a2cd4b7e-0efd-48d5-93c3-9ea9cf86ae3d-bozal.png",
+      "PackagePath": "staticwebassets\\img_prod\\a2cd4b7e-0efd-48d5-93c3-9ea9cf86ae3d-bozal.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\a79e680d-4cff-4857-941e-08839c0516a1-pelota_interactiva.png",
+      "PackagePath": "staticwebassets\\img_prod\\a79e680d-4cff-4857-941e-08839c0516a1-pelota_interactiva.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\a89de5df-192a-4665-8eda-1afdeebccea9-purina_excellent_gato_adult.png",
+      "PackagePath": "staticwebassets\\img_prod\\a89de5df-192a-4665-8eda-1afdeebccea9-purina_excellent_gato_adult.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\aebfd732-85bb-4a33-b949-11608daf4c2c-arnes_gato.png",
+      "PackagePath": "staticwebassets\\img_prod\\aebfd732-85bb-4a33-b949-11608daf4c2c-arnes_gato.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\arnes_gato.png",
+      "PackagePath": "staticwebassets\\img_prod\\arnes_gato.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\bozal.png",
+      "PackagePath": "staticwebassets\\img_prod\\bozal.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\cama_cuadrada_mascota.png",
+      "PackagePath": "staticwebassets\\img_prod\\cama_cuadrada_mascota.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\cama_dona.png",
+      "PackagePath": "staticwebassets\\img_prod\\cama_dona.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\cama_plastica.png",
+      "PackagePath": "staticwebassets\\img_prod\\cama_plastica.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\cama_roja_mascota.png",
+      "PackagePath": "staticwebassets\\img_prod\\cama_roja_mascota.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\colchon_doble_mascota.png",
+      "PackagePath": "staticwebassets\\img_prod\\colchon_doble_mascota.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\colchon_gris.png",
+      "PackagePath": "staticwebassets\\img_prod\\colchon_gris.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\collar_gato.png",
+      "PackagePath": "staticwebassets\\img_prod\\collar_gato.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\comedero_lento.png",
+      "PackagePath": "staticwebassets\\img_prod\\comedero_lento.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\correa_retractil.png",
+      "PackagePath": "staticwebassets\\img_prod\\correa_retractil.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\cueva_gato.png",
+      "PackagePath": "staticwebassets\\img_prod\\cueva_gato.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\d21b527d-3db8-40a8-89c0-fc92c6110692-juguete_grogu.png",
+      "PackagePath": "staticwebassets\\img_prod\\d21b527d-3db8-40a8-89c0-fc92c6110692-juguete_grogu.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\e842011f-6e01-43f6-b38a-0b35ca22b123-cama_plastica.png",
+      "PackagePath": "staticwebassets\\img_prod\\e842011f-6e01-43f6-b38a-0b35ca22b123-cama_plastica.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\ed402f23-b377-4ae0-aa1a-4d7c6725e97e-colchon_gris.png",
+      "PackagePath": "staticwebassets\\img_prod\\ed402f23-b377-4ae0-aa1a-4d7c6725e97e-colchon_gris.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\ef10eaa0-5e8d-4ce1-9667-0283bb69033c-peluche_perezoso.png",
+      "PackagePath": "staticwebassets\\img_prod\\ef10eaa0-5e8d-4ce1-9667-0283bb69033c-peluche_perezoso.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\fbc00b95-53e9-44e3-9b51-08279b3fbdde-proplan_gato_adult7.png",
+      "PackagePath": "staticwebassets\\img_prod\\fbc00b95-53e9-44e3-9b51-08279b3fbdde-proplan_gato_adult7.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\fc8391a7-45f3-4925-ac46-6b3cfb398be9-royal_canin_puppy_mini.png",
+      "PackagePath": "staticwebassets\\img_prod\\fc8391a7-45f3-4925-ac46-6b3cfb398be9-royal_canin_puppy_mini.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\juguete_ardilla.png",
+      "PackagePath": "staticwebassets\\img_prod\\juguete_ardilla.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\juguete_aro.png",
+      "PackagePath": "staticwebassets\\img_prod\\juguete_aro.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\juguete_grogu.png",
+      "PackagePath": "staticwebassets\\img_prod\\juguete_grogu.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\pelota_interactiva.png",
+      "PackagePath": "staticwebassets\\img_prod\\pelota_interactiva.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\pelotas_goma.png",
+      "PackagePath": "staticwebassets\\img_prod\\pelotas_goma.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\peluche_perezoso.png",
+      "PackagePath": "staticwebassets\\img_prod\\peluche_perezoso.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\proplan.png",
+      "PackagePath": "staticwebassets\\img_prod\\proplan.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\proplan_gato_adult7.png",
+      "PackagePath": "staticwebassets\\img_prod\\proplan_gato_adult7.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\proplan_gato_salmon_salsa.png",
+      "PackagePath": "staticwebassets\\img_prod\\proplan_gato_salmon_salsa.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\proplan_puppy.png",
+      "PackagePath": "staticwebassets\\img_prod\\proplan_puppy.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\purina_excellent_gato_adult.png",
+      "PackagePath": "staticwebassets\\img_prod\\purina_excellent_gato_adult.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\purina_excellent_skincare.png",
+      "PackagePath": "staticwebassets\\img_prod\\purina_excellent_skincare.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\rascador.png",
+      "PackagePath": "staticwebassets\\img_prod\\rascador.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\ropa_perro.png",
+      "PackagePath": "staticwebassets\\img_prod\\ropa_perro.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\ropa_perro_tejida.png",
+      "PackagePath": "staticwebassets\\img_prod\\ropa_perro_tejida.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\royal_canin_mini_adult8.png",
+      "PackagePath": "staticwebassets\\img_prod\\royal_canin_mini_adult8.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\royal_canin_puppy_mini.png",
+      "PackagePath": "staticwebassets\\img_prod\\royal_canin_puppy_mini.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\royal_canin_urinary.png",
+      "PackagePath": "staticwebassets\\img_prod\\royal_canin_urinary.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\soga_mordedor.png",
+      "PackagePath": "staticwebassets\\img_prod\\soga_mordedor.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_prod\\tunel_gato.png",
+      "PackagePath": "staticwebassets\\img_prod\\tunel_gato.png"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_serv\\img1_dr.jpg",
+      "PackagePath": "staticwebassets\\img_serv\\img1_dr.jpg"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\img_serv\\img2_baño.jpg",
+      "PackagePath": "staticwebassets\\img_serv\\img2_baño.jpg"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\jquery\\dist\\jquery.slim.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.js"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.js"
+    },
+    {
+      "Id": "C:\\Users\\lala\\Desktop\\UNIVERSIDAD\\2026\\PWA\\2da entrega proyecto\\CocoTienda\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.CocoTienda.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.CocoTienda.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.CocoTienda.props",
+      "PackagePath": "build\\CocoTienda.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.CocoTienda.props",
+      "PackagePath": "buildMultiTargeting\\CocoTienda.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.CocoTienda.props",
+      "PackagePath": "buildTransitive\\CocoTienda.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,49 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model List<CocoTienda.Models.Productos>
+@{
+    ViewData["Title"] = "Administrar Productos";
+}
+
+<div class="card m-3">
+    <div class="card-header d-flex justify-content-between align-items-center">
+        <h4>Lista de Productos</h4>
+    </div>
+    <div>
+        <a class="btn btn-secondary btn-sm" asp-controller="Categoria" asp-action="Administrar">Categorías</a>
+        <a class="btn btn-secondary btn-sm" asp-controller="Usuario" asp-action="Administrar">Usuarios</a>
+        <a class="btn btn-danger btn-sm" asp-controller="Usuario" asp-action="Logout">Cerrar Sesión</a>
+    </div>
+    <div class="card-body">
+        <a class="btn btn-primary" asp-action="Crear" asp-controller="Productos">Nuevo Producto</a>
+    </div>
+    <hr />
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Descripción</th>
+                <th>Precio</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Nombre</td>
+                    <td>@item.Descripción</td>
+                    <td>$@item.Precio</td>
+                    <td>
+                        <a class="btn btn-success" asp-action="Editar" asp-controller="Productos" asp-route-Id="@item.Id">Editar</a>
+                        <a class="btn btn-danger" asp-action="Eliminar" asp-controller="Productos" asp-route-Id="@item.Id">Eliminar</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

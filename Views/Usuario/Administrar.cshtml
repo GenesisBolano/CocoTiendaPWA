@@ -1,0 +1,37 @@
+﻿@model List<CocoTienda.Models.Usuario>
+
+@{
+    ViewData["Title"] = "Administrar Usuarios";
+}
+
+<div class="card m-3">
+    <div class="card-header d-flex justify-content-between align-items-center">
+        <h4>Lista de Usuarios</h4>
+        <a class="btn btn-danger btn-sm" asp-controller="Usuario" asp-action="Logout">Cerrar Sesión</a>
+    </div>
+    <div class="card-body">
+        <a class="btn btn-primary" asp-action="Crear" asp-controller="Usuario">Nuevo Usuario</a>
+        <a class="btn btn-secondary ms-2" asp-action="Administrar" asp-controller="Productos">Volver</a>
+    </div>
+    <hr />
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Usuario</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.NombreUsuario</td>
+                    <td>
+                        <a class="btn btn-success btn-sm" asp-action="Editar" asp-controller="Usuario" asp-route-Id="@item.Id">Editar</a>
+                        <a class="btn btn-danger btn-sm" asp-action="Eliminar" asp-controller="Usuario" asp-route-Id="@item.Id">Eliminar</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
